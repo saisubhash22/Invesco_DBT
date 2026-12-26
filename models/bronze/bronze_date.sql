@@ -1,4 +1,7 @@
 Select *
 FROM 
-    {{source('source','dim_date')}}   
+    {{source('source','dim_date')}}          
+
+
+###################
 
